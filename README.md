@@ -59,7 +59,7 @@ Handles disambiguation errors with multiple page options
 
 Handles page not found errors
 
-Friendly CLI with random greetings
+
 
 📱 Applications
 
